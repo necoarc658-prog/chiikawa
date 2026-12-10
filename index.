@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Чикава</title>
+    <style>
+        body { font-family: Arial; background: #FFF5F7; margin: 0; padding: 0; }
+        header { background: #FFB6C1; padding: 20px; text-align: center; }
+        h1 { color: white; margin: 0; }
+        nav { margin-top: 15px; }
+        nav a { color: white; background: #FF69B4; padding: 10px 20px; text-decoration: none; border-radius: 20px; margin: 0 10px; }
+        section { padding: 40px 20px; max-width: 800px; margin: 30px auto; background: white; border-radius: 15px; }
+        h2 { color: #FF69B4; }
+        .char-card { background: #FFF0F5; padding: 15px; border-radius: 15px; border: 2px solid #FFB6C1; margin: 10px; }
+        .rutube-btn { background: #0077FF; color: white; padding: 10px 15px; text-decoration: none; border-radius: 8px; display: inline-block; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐹 Мир Чикавы 🐹</h1>
+        <nav>
+            <a href="#characters">Персонажи</a>
+            <a href="#merch">Мерч</a>
+            <a href="#episodes">Серии</a>
+        </nav>
+    </header>
+    <section id="characters">
+        <h2>1. Персонажи</h2>
+        <div class="char-card"><h3>Чикава</h3><p>Маленький и милый герой</p></div>
+        <div class="char-card"><h3>Хачиварэ</h3><p>Лучший друг, котик</p></div>
+        <div class="char-card"><h3>Усаги</h3><p>Энергичный кролик</p></div>
+    </section>
+    <section id="merch">
+        <h2>2. Мерч</h2>
+        <ul><li>🧸 Плюшевые игрушки</li><li>🔑 Брелоки</li><li>🍱 Канцелярия</li></ul>
+    </section>
+    <section id="episodes">
+        <h2>3. Серии</h2>
+        <div class="char-card">
+            <h3>Серия 1</h3>
+            <a href="https://rutube.ru/video/9f3b1a2c3d4e5f6g7h8i9j0k/" target="_blank" class="rutube-btn">▶ Смотреть на Rutube</a>
+        </div>
+        <div class="char-card">
+            <h3>Серия 2</h3>
+            <a href="https://rutube.ru/video/1a2b3c4d5e6f7g8h9i0j1k2l/" target="_blank" class="rutube-btn">▶ Смотреть на Rutube</a>
+        </div>
+    </section>
+</body>
+</html>
