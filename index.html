@@ -10,7 +10,7 @@
         header { background: #FFB6C1; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 100; }
         h1 { color: white; margin: 0; }
         nav { margin-top: 15px; }
-        nav a { color: white; background: #FF69B4; padding: 10px 20px; text-decoration: none; border-radius: 20px; margin: 0 10px; display: inline-block; }
+        nav a { color: white; background: #FF69B4; padding: 10px 20px; text-decoration: none; border-radius: 20px; margin: 5px; display: inline-block; }
         nav a:hover { background: #FF1493; }
         section { padding: 40px 20px; max-width: 800px; margin: 30px auto; background: white; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
         h2 { color: #FF69B4; border-bottom: 2px dashed #FFB6C1; padding-bottom: 10px; }
@@ -33,7 +33,12 @@
         .shop-btn.yandex { background: #FFCC00; color: #333; }
         .shop-btn.yandex:hover { background: #E6B800; }
         .episode-card { background: #FFF0F5; padding: 15px; border-radius: 15px; border: 2px solid #FFB6C1; margin: 15px 0; }
-        .episode-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+        .episode-card img { width: 100%; height: 220px; object-fit: cover; border-radius: 10px; }
+        .history-content { display: flex; gap: 30px; align-items: flex-start; flex-wrap: wrap; }
+        .history-content img { width: 300px; border-radius: 15px; border: 3px solid #FFB6C1; flex-shrink: 0; }
+        .history-text { flex-grow: 1; line-height: 1.6; }
+        .history-text h3 { color: #FF69B4; margin-top: 20px; }
+        .timeline { background: #FFF0F5; padding: 15px; border-radius: 10px; margin: 15px 0; border-left: 4px solid #FF69B4; }
         footer { text-align: center; padding: 20px; color: #888; }
     </style>
 </head>
@@ -44,6 +49,7 @@
             <a href="#characters">Персонажи</a>
             <a href="#merch">Мерч</a>
             <a href="#episodes">Серии</a>
+            <a href="#history">История</a>
         </nav>
     </header>
 
@@ -71,31 +77,28 @@
     <section id="merch">
         <h2>2. Мерч</h2>
         <p style="text-align: center; color: #888; margin-bottom: 20px;">Где можно купить товары с Чикавой:</p>
-        
         <div class="merch-item">
             <img src="https://avatars.mds.yandex.net/get-mpic/13455428/2a0000019b1670f34608220a00d1ab0b5de1/orig" alt="Игрушка Чикава">
             <div class="merch-info">
                 <h3>🧸 Плюшевая игрушка Чикава</h3>
-                <p>Мягкая и милая игрушка для объятий. Отлично подходит для декора комнаты!</p>
-                <a href="https://aliexpress.ru/" target="_blank" class="shop-btn ali">🛒 Купить на AliExpress</a>
+                <p>Мягкая и милая игрушка для объятий.</p>
+                <a href="https://aliexpress.ru/" target="_blank" class="shop-btn ali">🛒 AliExpress</a>
             </div>
         </div>
-
         <div class="merch-item">
             <img src="https://basket-45.wbbasket.ru/vol13098/part1309876/1309876093/images/big/1.webp" alt="Светящаяся игрушка">
             <div class="merch-info">
                 <h3>💡 Светящаяся игрушка Кawaii</h3>
-                <p>Эксклюзивная светящаяся мультяшная игрушка для декора спальни или рабочего стола.</p>
-                <a href="https://www.ozon.ru/product/eksklyuzivnaya-svetyashchayasya-multyashnaya-igrushka-kavai-chikavy-dlya-dekora-spalnogo-stola-3241512197/" target="_blank" class="shop-btn ozon">🛒 Купить на Ozon</a>
+                <p>Эксклюзивная светящаяся игрушка для декора.</p>
+                <a href="https://www.ozon.ru/product/eksklyuzivnaya-svetyashchayasya-multyashnaya-igrushka-kavai-chikavy-dlya-dekora-spalnogo-stola-3241512197/" target="_blank" class="shop-btn ozon">🛒 Ozon</a>
             </div>
         </div>
-
         <div class="merch-item">
             <img src="https://img.joomcdn.net/92d2d44e3349d9052cbb0582beb4afde34d0aff7_original.jpeg" alt="Мерч Чикава">
             <div class="merch-info">
                 <h3>🎁 Коллекционный мерч</h3>
-                <p>Различные товары с персонажами Чикавы: брелоки, наклейки, канцелярия и многое другое!</p>
-                <a href="https://market.yandex.ru/" target="_blank" class="shop-btn yandex">🛒 Купить на Яндекс Маркете</a>
+                <p>Брелоки, наклейки, канцелярия и другое!</p>
+                <a href="https://market.yandex.ru/" target="_blank" class="shop-btn yandex">🛒 Яндекс Маркет</a>
             </div>
         </div>
     </section>
@@ -103,22 +106,56 @@
     <section id="episodes">
         <h2>3. Серии</h2>
         <div class="episode-card">
-            <img src="https://konnichiwa.ru/wp-content/uploads/2025/09/psa_micjd41vpf9ouiwz4vyte_ssut4ufhe8yu0i-xyj2cmbylmyfkjjrg5yazltr5q9ur6u0hxenc2tjuiq0i2h.jpg" alt="Серия 1">
-            <h3>Серия 1: Приключения Чикавы</h3>
-            <p>Смотрите первую серию любимого аниме!</p>
+            <img src="https://image.qwenlm.ai/public_source/6440834e-4294-4f10-8008-931dc572ff47/14bf2ecbc-2eb0-42ae-8e1f-88a2efbfff421721.png" alt="Серия 1">
+            <h3>Серия 1: Вкусный рамен 🍜</h3>
+            <p>Друзья идут в лапшичную пробовать рамен.</p>
             <a href="https://rutube.ru/video/84e422a11a5e9ab7f6dff83d7dfa8872/" target="_blank" class="rutube-btn">▶ Смотреть на Rutube</a>
         </div>
         <div class="episode-card">
-            <img src="https://i.pinimg.com/474x/d3/b6/38/d3b638d1b0fd556656f03deb1305f01f.jpg" alt="Серия 2">
-            <h3>Серия 2: Хативаре и друзья</h3>
-            <p>Продолжение приключений!</p>
+            <img src="https://image.qwenlm.ai/public_source/6440834e-4294-4f10-8008-931dc572ff47/44bf2ecbc-2eb0-42ae-8e1f-88a2efbfff422584.png" alt="Серия 2">
+            <h3>Серия 2: Дождливый день ☔</h3>
+            <p>Милые дождевые наряды персонажей.</p>
             <a href="https://rutube.ru/video/84e422a11a5e9ab7f6dff83d7dfa8872/" target="_blank" class="rutube-btn">▶ Смотреть на Rutube</a>
         </div>
         <div class="episode-card">
-            <img src="https://i.pinimg.com/474x/00/1b/09/001b09132f36ad5684b5d2c0cf0f7c50.jpg" alt="Серия 3">
-            <h3>Серия 3: Усаги в деле</h3>
-            <p>Самая весёлая серия с Усаги!</p>
+            <img src="https://image.qwenlm.ai/public_source/6440834e-4294-4f10-8008-931dc572ff47/64bf2ecbc-2eb0-42ae-8e1f-88a2efbfff423790.png" alt="Серия 3">
+            <h3>Серия 3: Остров русалок 🧜</h3>
+            <p>Все персонажи собираются вместе на острове.</p>
             <a href="https://rutube.ru/video/84e422a11a5e9ab7f6dff83d7dfa8872/" target="_blank" class="rutube-btn">▶ Смотреть на Rutube</a>
+        </div>
+    </section>
+
+    <section id="history">
+        <h2>4. История создания</h2>
+        <div class="history-content">
+            <img src="https://i.pinimg.com/474x/94/20/71/942071853ef663e63877d52d76403694.jpg" alt="Чиикана">
+            <div class="history-text">
+                <h3>🎨 Как появился Чиикана?</h3>
+                <p>
+                    <b>Чиикана</b> (яп. ちいかわ, сокращение от <i>«На́нка ти:сакутэ кава́йи яцу»</i> — «Что-то маленькое и милое») — это японский комикс и аниме-сериал, созданный художницей <b>Нагано</b>.
+                </p>
+                
+                <div class="timeline">
+                    <b>📅 2017 год</b> — Нагано начала публиковать короткие комиксы про маленького белого зверька в своём Twitter-аккаунте. Персонаж сразу покорил сердца читателей своей милой внешностью и трогательными историями.
+                </div>
+                
+                <div class="timeline">
+                    <b>📅 2020 год</b> — Комикс стал настолько популярным, что издательство <b>Takeshobo</b> выпустило первый том манги. К этому моменту у Нагано уже были сотни тысяч подписчиков.
+                </div>
+                
+                <div class="timeline">
+                    <b>📅 Апрель 2022 года</b> — Студия <b>Doga Kobo</b> выпустила аниме-адаптацию. Короткие серии (по 1-2 минуты) выходили ежедневно и мгновенно стали вирусными в социальных сетях.
+                </div>
+                
+                <div class="timeline">
+                    <b>📅 2023-2024 годы</b> — Чиикана превратился в настоящий культурный феномен. Появились коллаборации с McDonald's, Uniqlo, Sanrio и другими брендами. Товары с персонажами раскупаются за считанные минуты.
+                </div>
+
+                <h3>💡 В чём секрет успеха?</h3>
+                <p>
+                    Несмотря на милую внешность персонажей, истории часто затрагивают серьёзные темы: дружбу, страх, одиночество, взросление. Этот контраст между «каваий»-внешностью и глубоким содержанием покорил миллионы людей по всему миру.
+                </p>
+            </div>
         </div>
     </section>
 
