@@ -2,27 +2,21 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chiikawa</title>
     <style>
-        body { font-family: Arial; background: #FFF5F7; margin: 0; padding: 0; scroll-behavior: smooth; }
-        header { background: #FFB6C1; padding: 20px; text-align: center; position: sticky; top: 0; }
-        h1 { color: white; margin: 0; }
-        nav { margin-top: 15px; }
-        nav a { color: white; background: #FF69B4; padding: 10px 20px; text-decoration: none; border-radius: 20px; margin: 0 10px; display: inline-block; }
-        nav a:hover { background: #FF1493; }
-        section { padding: 40px 20px; max-width: 800px; margin: 30px auto; background: white; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
-        h2 { color: #FF69B4; border-bottom: 2px dashed #FFB6C1; padding-bottom: 10px; }
-        .characters { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
-        .char-card { background: #FFF0F5; padding: 15px; border-radius: 15px; border: 2px solid #FFB6C1; width: 200px; text-align: center; }
-        .rutube-btn { background: #0077FF; color: white; padding: 10px 15px; text-decoration: none; border-radius: 8px; display: inline-block; margin-top: 10px; }
-        .rutube-btn:hover { background: #0055CC; }
-        footer { text-align: center; padding: 20px; color: #888; }
+        body { font-family: Arial; background: #FFF5F7; margin: 0; }
+        header { background: #FFB6C1; padding: 20px; text-align: center; }
+        h1 { color: white; }
+        nav a { color: white; background: #FF69B4; padding: 10px; margin: 5px; text-decoration: none; border-radius: 20px; display: inline-block; }
+        section { padding: 40px; max-width: 800px; margin: 30px auto; background: white; border-radius: 15px; }
+        h2 { color: #FF69B4; }
+        .char-card { background: #FFF0F5; padding: 15px; border-radius: 15px; border: 2px solid #FFB6C1; margin: 10px; }
+        .rutube-btn { background: #0077FF; color: white; padding: 10px; text-decoration: none; border-radius: 8px; display: inline-block; }
     </style>
 </head>
 <body>
     <header>
-        <h1>🐹 Chiikawa World 🐹</h1>
+        <h1>Chiikawa</h1>
         <nav>
             <a href="#characters">Characters</a>
             <a href="#merch">Merch</a>
@@ -31,33 +25,20 @@
     </header>
     <section id="characters">
         <h2>1. Characters</h2>
-        <div class="characters">
-            <div class="char-card"><h3>Chiikawa</h3><p>Small and cute hero</p></div>
-            <div class="char-card"><h3>Hachiware</h3><p>Best friend, a cat</p></div>
-            <div class="char-card"><h3>Usagi</h3><p>Energetic rabbit</p></div>
-        </div>
+        <div class="char-card"><h3>Chiikawa</h3><p>Cute hero</p></div>
+        <div class="char-card"><h3>Hachiware</h3><p>Cat friend</p></div>
+        <div class="char-card"><h3>Usagi</h3><p>Rabbit</p></div>
     </section>
     <section id="merch">
         <h2>2. Merch</h2>
-        <ul>
-            <li>🧸 Plush toys</li>
-            <li>🔑 Keychains</li>
-            <li>🍱 Stationery</li>
-        </ul>
+        <ul><li>Toys</li><li>Keychains</li><li>Stationery</li></ul>
     </section>
     <section id="episodes">
         <h2>3. Episodes</h2>
-        <div class="char-card" style="width: 100%; text-align: left; margin-bottom: 15px;">
+        <div class="char-card">
             <h3>Episode 1</h3>
-            <a href="https://rutube.ru/video/9f3b1a2c3d4e5f6g7h8i9j0k/" target="_blank" class="rutube-btn">▶ Watch on Rutube</a>
-        </div>
-        <div class="char-card" style="width: 100%; text-align: left; margin-bottom: 15px;">
-            <h3>Episode 2</h3>
-            <a href="https://rutube.ru/video/1a2b3c4d5e6f7g8h9i0j1k2l/" target="_blank" class="rutube-btn">▶ Watch on Rutube</a>
+            <a href="https://rutube.ru/video/9f3b1a2c3d4e5f6g7h8i9j0k/" class="rutube-btn">Watch on Rutube</a>
         </div>
     </section>
-    <footer>
-        <p>Made with love for Chiikawa ❤️ | 2026</p>
-    </footer>
 </body>
 </html>
